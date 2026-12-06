@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "name": "Varsha Sharma",
+      "section": "CA",
+      "marks": 90,
+      "grade": "A+",
+      "id": "7z3LYI3rf98"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

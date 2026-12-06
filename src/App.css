@@ -1,0 +1,92 @@
+
+.App {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fb;
+  min-height: 100vh;
+}
+
+h1 {
+  color: #344767;
+}
+
+h2 {
+  color: #344767;
+}
+
+button {
+  padding: 9px 15px;
+  margin: 5px;
+  background-color: #6c8ebf;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #5275a5;
+}
+
+input {
+  padding: 10px;
+  width: 220px;
+  border: 1px solid #ccd3df;
+  border-radius: 5px;
+}
+
+table {
+  margin: 25px auto;
+  border-collapse: collapse;
+  width: 90%;
+  background-color: white;
+}
+
+th {
+  background-color: #dce6f3;
+  color: #344767;
+}
+
+td, th {
+  padding: 12px;
+  border: 1px solid #d5dce6;
+}
+td {
+  color: #344767;
+  background-color: #ffffff;
+}
+
+th {
+  color: #344767;
+  background-color: #dce6f3;
+}
+
+input,
+select {
+  padding: 11px 14px;
+  margin: 8px;
+  border: 1px solid #b8cbe3;
+  border-radius: 8px;
+  background-color: #eaf2fc;
+  color: #344767;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input::placeholder {
+  color: #7185a3;
+}
+
+input:focus,
+select:focus {
+  border-color: #6c8ebf;
+  background-color: #ffffff;
+  box-shadow: 0 0 5px #a9c4e8;
+}
+
+select {
+  cursor: pointer;
+  min-width: 190px;
+}
